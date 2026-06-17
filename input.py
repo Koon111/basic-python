@@ -1,0 +1,13 @@
+#input只会返回字符串
+user_age=input("请输入您的年龄：")
+print("你今年"+user_age+"岁了"+"!")
+#整数不能和字符连接在一起打印
+user_age=int(user_age)
+user_ten_years_later_age=10+user_age
+print("十年后你"+"user_ten_years_later_age"+"岁了")
+print("十年后你"+str(user_ten_years_later_age)+"岁了")
+#BMI=体重/(身高**2）
+weight=float(input("请输入您的体重(kg):"))
+height=float(input("请输入您的身高(m):"))
+BMI=weight/(height**2)
+print("您的BMI值为"+str(BMI))
